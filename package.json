@@ -1,0 +1,11 @@
+{
+  "name": "floorverdict",
+  "version": "0.1.0",
+  "description": "Zero-dependency floor plan engine for AI agents: brief or spec to SVG+DXF plan, BNBC/seismic/light checks, BOQ cost estimate. CLI + MCP + skill.",
+  "type": "module",
+  "bin": { "floorverdict": "floorverdict.mjs", "floorverdict-mcp": "mcp-server.mjs" },
+  "keywords": ["floor-plan","house-plan","ai-agents","mcp","mcp-server","agent-skills","architecture","bnbc","earthquake","boq","construction-cost","dxf","svg","zero-dependencies","claude-code","cursor","bangladesh","building-design","layout","structural"],
+  "author": "Md Nazmul Haque (Naz Neural Labs)",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
