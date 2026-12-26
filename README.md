@@ -3,7 +3,7 @@
 floorverdict is a floor plan engine built for AI agents, now also as a pure-Rust zero-crate binary (447 KB, `cargo build --release`, brief mode). The Node version below adds spec-JSON input and MCP.
 one command turns a brief like `3bed 2bath 1200sqft 2floor` (or a spec
 JSON) into a dimensioned SVG + DXF floor plan with furniture, column
-positions, engineering checks and a construction cost estimate. 23.6 KB
+positions, engineering checks and a construction cost estimate. 23.8 KB
 total, downloads nothing, works offline.
 
 Heavy incumbents (AutoCAD, SketchUp, Sweet Home 3D) are GUI apps an
@@ -33,10 +33,14 @@ findings, total area, BOQ, services counts.
 
 ## BOQ cost estimate
 
-Bangladesh 2026 thumb rules (checked 2026-12-16): rod 4.5 kg/sqft,
-cement 0.4 bag/sqft, bricks 10/sqft; grey structure Tk 1,750–2,350/sqft,
-standard finish Tk 2,200–3,600/sqft. Estimate only — excludes land,
-approvals and VAT. Verify prices the week you buy.
+Bangladesh 2026 thumb rules (checked 2026-12-16, rates re-checked
+2026-12-26): rod 4.5 kg/sqft, cement 0.4 bag/sqft, bricks 10/sqft;
+grey structure Tk 1,750–2,350/sqft, standard finish
+Tk 2,200–3,600/sqft. December 2026 published ranges (rod
+Tk 91,000–93,500/tonne, cement Tk 540–580/bag, brick
+Tk 13,000–14,500 per thousand) sit inside these bands, so no
+number changed. Estimate only — excludes land, approvals and VAT.
+Verify prices the week you buy.
 
 ## Honest limits
 
