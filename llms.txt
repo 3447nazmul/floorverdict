@@ -2,4 +2,4 @@
 Zero-dependency floor plan engine for AI agents. Brief or spec JSON to
 dimensioned SVG+DXF plan, BNBC 2020 / seismic plan-shape / light checks,
 BOQ construction cost estimate (Bangladesh 2026 rates, labelled estimate).
-CLI + MCP server + agent skill. 23.6 KB, offline, MIT.
+CLI + MCP server + agent skill. 23.8 KB, offline, MIT.
