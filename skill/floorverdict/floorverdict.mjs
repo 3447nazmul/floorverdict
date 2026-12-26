@@ -236,12 +236,15 @@ dxf += '0\nENDSEC\n0\nEOF\n';
 if (outSvg) writeFileSync(outSvg.replace(/\.svg$/, '.dxf'), dxf);
 if (outSvg) writeFileSync(outSvg, svg);
 
-// BOQ estimate (Bangladesh thumb rules, researched 2026-12-16:
-// rod 3.5-5.5 kg/sqft, cement 0.35-0.55 bag/sqft, bricks 8-12/sqft;
-// 2026 prices rod Tk92,500-94,500/tonne Sep, cement Tk490-580/bag,
-// brick Tk10-15/pc. Estimate only, excludes land/approvals/VAT.)
+// BOQ estimate (Bangladesh thumb rules, researched 2026-12-16,
+// re-checked 2026-12-26: rod 3.5-5.5 kg/sqft, cement 0.35-0.55
+// bag/sqft, bricks 8-12/sqft; Dec 2026 published ranges rod
+// Tk91,000-93,500/tonne (tracker refresh 14-16 Dec), cement
+// Tk540-580/bag (TCB via Financial Express; midpoint Tk560),
+// brick Tk13,000-14,500 per thousand — all inside the bands below,
+// so no number changed. Estimate only, excludes land/approvals/VAT.)
 const boq = {
-  note: 'Estimate only (Bangladesh 2026 thumb rules, checked 2026-12-16). Excludes land, approvals, VAT, design fees. Verify prices the week you buy.',
+  note: 'Estimate only (Bangladesh 2026 thumb rules, checked 2026-12-26). Excludes land, approvals, VAT, design fees. Verify prices the week you buy.',
   rodKg: Math.round(totalArea * 4.5),
   cementBags: Math.round(totalArea * 0.4),
   bricks: Math.round(totalArea * 10),
