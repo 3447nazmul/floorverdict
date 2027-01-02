@@ -33,13 +33,13 @@ findings, total area, BOQ, services counts.
 
 ## BOQ cost estimate
 
-Bangladesh 2026 thumb rules (checked 2026-12-16, rates re-checked
-2026-12-26): rod 4.5 kg/sqft, cement 0.4 bag/sqft, bricks 10/sqft;
-grey structure Tk 1,750–2,350/sqft, standard finish
-Tk 2,200–3,600/sqft. December 2026 published ranges (rod
-Tk 91,000–93,500/tonne, cement Tk 540–580/bag, brick
-Tk 13,000–14,500 per thousand) sit inside these bands, so no
-number changed. Estimate only — excludes land, approvals and VAT.
+Bangladesh thumb rules (checked 2026-12-16, rates re-checked
+2026-12-26 and 2027-01-02): rod 4.5 kg/sqft, cement 0.4 bag/sqft,
+bricks 10/sqft; grey structure Tk 1,750–2,350/sqft, standard finish
+Tk 2,200–3,600/sqft. Latest dated published ranges (rod
+Tk 88,500–93,500/tonne, brand boards 23 Dec 2026; cement
+Tk 470–580/bag, December 2026 analyses; brick Tk 13,000–14,500 per
+thousand) still sit inside these bands, so no number changed. Estimate only — excludes land, approvals and VAT.
 Verify prices the week you buy.
 
 ## Honest limits
